@@ -6240,7 +6240,7 @@ function EmployerApplicants() {
   const toast = useToast();
   const { id = "" } = useParams();
   const { user } = useContext(AuthContext);
-  const job = jobService.byId(id);
+  const job = jobService.mineById(id);
   const [filter, setFilter] = useState("ALL");
   const [confirm, setConfirm] = useState<{
     app: Application;
